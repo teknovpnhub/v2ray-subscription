@@ -1,3 +1,7 @@
+customer122 | unblocked | [Note: 405.9.8 | blocked 2026-11-28] | 2026-11-29 17:20
+
+customer122 | manual_delete | User manually removed [Note: 405.9.8 | blocked 2026-11-28] | 2026-11-29 17:20
+
 customer156 | added | [Note: 405.9.8] | 2026-11-29 13:23
 
 customer155 | added | [Note: 405.9.8] | 2026-11-29 12:32

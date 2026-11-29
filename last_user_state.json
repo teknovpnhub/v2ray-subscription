@@ -1,5 +1,6 @@
 {
   "usernames": [
+    "customer122",
     "customer156",
     "customer155",
     "customer110",
@@ -18,7 +19,6 @@
     "customer114",
     "customer113",
     "customer117",
-    "customer122",
     "customer123",
     "customer118",
     "customer63",
@@ -224,6 +224,7 @@
     "mm"
   ],
   "lines": {
+    "customer122": "customer122 #405.9.8",
     "customer156": "customer156 #405.9.8",
     "customer155": "customer155 #405.9.8",
     "customer110": "customer110 #405.9.7",
@@ -242,7 +243,6 @@
     "customer114": "🚫customer114 #405.7.26 | blocked 2026-11-28",
     "customer113": "🚫customer113 #405.7.26 | blocked 2026-11-28",
     "customer117": "🚫customer117 #405.7.26 | blocked 2026-11-28",
-    "customer122": "🚫customer122 #405.7.30 | blocked 2026-11-28",
     "customer123": "🚫customer123 #405.7.30 | blocked 2026-11-28",
     "customer118": "🚫customer118 #405.7.26 | blocked 2026-11-28",
     "customer63": "🚫customer63 #405.7.25 | blocked 2026-11-28",
@@ -447,5 +447,5 @@
     "azmun": "azmun #404.4.29",
     "mm": "🚫mm"
   },
-  "timestamp": "2026-11-29 15:07"
+  "timestamp": "2026-11-29 17:20"
 }
