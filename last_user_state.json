@@ -1,9 +1,9 @@
 {
   "usernames": [
+    "jafar",
     "soheyl",
     "javad",
     "ehsan",
-    "jafar",
     "customer23",
     "customer66",
     "customer111",
@@ -227,10 +227,10 @@
     "mm"
   ],
   "lines": {
+    "jafar": "jafar #| src: servers1.txt,masque.txt",
     "soheyl": "soheyl #405.9.9 | src: servers1.txt,masque.txt",
     "javad": "javad",
     "ehsan": "ehsan #404.8.3",
-    "jafar": "jafar",
     "customer23": "customer23 #405.8.7",
     "customer66": "customer66 #405.8.2",
     "customer111": "customer111 #405.8.18",
@@ -453,5 +453,5 @@
     "azmun": "azmun #404.4.29",
     "mm": "🚫mm"
   },
-  "timestamp": "2026-11-30 19:23"
+  "timestamp": "2026-11-30 19:28"
 }
