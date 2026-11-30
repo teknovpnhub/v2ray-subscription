@@ -1,3 +1,6 @@
+habib.mojallal #404.7.25 | src: servers1.txt
+customer66 #405.8.2 | src: servers1.txt
+customer23 #405.8.7 | src: servers1.txt
 customer154 #405.9.7 | src: aether.txt,masque.txt
 soheyl #405.9.9 | src: masque.txt,wireguard.txt,aether.txt
 hamed.ayubi #405.5.11 | src: aether.txt,masque.txt,wireguard.txt,servers1.txt
@@ -8,11 +11,8 @@ customer157 #405.9.8 | src: masque.txt,aether.txt
 customer128 #405.8.5 | src: masque.txt,servers.txt
 a.reza #| src: masque.txt,aether.txt
 ehsan #404.8.3 masque.txt,wireguard.txt,aether.txt
-customer23 #405.8.7 ---src servers1.txt
-customer66 #405.8.2 ---src servers1.txt
 meysam.bampuri
 customer2 #405.9.3
-habib.mojallal #404.7.25 ---src servers1.txt
 sajad.samadzade #405.9.9
 shamsollah.sedigi #405.9.9
 customer158 #405.9.9
