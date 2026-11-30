@@ -1,5 +1,6 @@
 {
   "usernames": [
+    "sajad.samadzade",
     "soheyl",
     "shamsollah.sedigi",
     "customer158",
@@ -136,7 +137,6 @@
     "customer124",
     "shokrzade",
     "salamzade",
-    "sajad.samadzade",
     "customer67",
     "hoseyn.gotbi",
     "customer78",
@@ -227,6 +227,7 @@
     "mm"
   ],
   "lines": {
+    "sajad.samadzade": "sajad.samadzade #405.9.9",
     "soheyl": "soheyl #405.9.9 | src: aether.txt,masque.txt",
     "shamsollah.sedigi": "shamsollah.sedigi #405.9.9",
     "customer158": "customer158 #405.9.9",
@@ -363,7 +364,6 @@
     "customer124": "customer124 #405.8.2",
     "shokrzade": "shokrzade #405.8.2",
     "salamzade": "salamzade #405.8.2",
-    "sajad.samadzade": "🚫sajad.samadzade  #405.6.21 | blocked 2026-10-24",
     "customer67": "🚫customer67 #405.6.18 | blocked 2026-10-24",
     "hoseyn.gotbi": "🚫hoseyn.gotbi #405.6.17 | blocked 2026-10-24",
     "customer78": "🚫customer78 #405.6.24 | blocked 2026-10-24",
@@ -453,5 +453,5 @@
     "azmun": "azmun #404.4.29",
     "mm": "🚫mm"
   },
-  "timestamp": "2026-11-30 17:33"
+  "timestamp": "2026-11-30 17:40"
 }
