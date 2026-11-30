@@ -1,18 +1,18 @@
-jafar #| src: servers1.txt,masque.txt
-soheyl #405.9.9 | src: servers1.txt,masque.txt
-javad
-ehsan #404.8.3
+jafar ---src masque.txt,wireguard.txt,aether.txt
+soheyl #405.9.9 ---src masque.txt,wireguard.txt,aether.txt
+javad ---src masque.txt,wireguard.txt,aether.txt
+ehsan #404.8.3 masque.txt,wireguard.txt,aether.txt
 customer23 #405.8.7
 customer66 #405.8.2
-customer111 #405.8.18
-customer154 #405.9.7
+customer111 #405.8.18 ---src masque.txt,aether.txt
+customer154 #405.9.7 ---src aether.txt,masque.txt
 meysam.bampuri
-a.reza #
+a.reza  ---src masque.txt,aether.txt
 customer2 #405.9.3
 habib.mojallal #404.7.25
-customer128 #405.8.5
-hamed.ayubi #405.5.11
-customer157 #405.9.8
+customer128 #405.8.5 ---src masque.txt,servers.txt
+hamed.ayubi #405.5.11 ---src aether.txt,masque.txt,wireguard.txt,servers1.txt
+customer157 #405.9.8 ---src masque.txt,aether.txt
 sajad.samadzade #405.9.9
 shamsollah.sedigi #405.9.9
 customer158 #405.9.9
