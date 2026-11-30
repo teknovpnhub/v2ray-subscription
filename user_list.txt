@@ -134,7 +134,7 @@ vip1 #| src: servers1.txt
 customer124 #405.8.2
 shokrzade #405.8.2
 salamzade #405.8.2
-🚫sajad.samadzade  #405.6.21 | blocked 2026-10-24
+🚫sajad.samadzade ---ub  #405.9.9
 🚫customer67 #405.6.18 | blocked 2026-10-24
 🚫hoseyn.gotbi #405.6.17 | blocked 2026-10-24
 🚫customer78 #405.6.24 | blocked 2026-10-24
