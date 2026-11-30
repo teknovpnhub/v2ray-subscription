@@ -2,11 +2,11 @@
 servers.warp.txt: OFF
 servers.txt: OFF
 pt.configs.txt: OFF ---noflags
-✓ servers1.txt: ON
+✓ servers1.txt: OFF
 test1: OFF
 aether.txt: OFF ---noflags
 tor.txt: OFF
-masque.txt: OFF ---noflags
+masque.txt: ON ---noflags
 wireguard.txt: OFF ---noflags
 --------------------------------
 # === SETTINGS ===
