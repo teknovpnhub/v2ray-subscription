@@ -1,3 +1,6 @@
+javad
+ehsan #404.8.3
+jafar
 customer23 #405.8.7
 customer66 #405.8.2
 customer111 #405.8.18
@@ -93,9 +96,6 @@ alireza.gareahmadi #405.3.23 | src: masque.txt,wireguard.txt
 🚫customer15 #405.7.9 | blocked 2026-11-07
 🚫customer90 #405.7.4 | blocked 2026-11-07
 tes1
-ehsan #404.8.3
-javad
-jafar
 mahya #405.8.14
 customer71 #405.8.14
 customer137 #405.8.14

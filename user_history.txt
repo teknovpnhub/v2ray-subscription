@@ -1,3 +1,15 @@
+javad | manual_change | Changes:
+- javad #| src: wireguard.txt,aether.txt,masque.txt
++ javad | 2026-11-30 18:28
+
+jafar | manual_change | Changes:
+- jafar #| src: aether.txt,masque.txt,wireguard.txt
++ jafar | 2026-11-30 18:28
+
+ehsan | manual_change | Changes:
+- ehsan #404.8.3 | src: wireguard.txt,aether.txt,masque.txt
++ ehsan #404.8.3 [Note: 404.8.3] | 2026-11-30 18:28
+
 customer2 | manual_change | Changes:
 - customer2 #405.9.3 | src: servers1.txt
 + customer2 #405.9.3 [Note: 405.9.3] | 2026-11-30 18:10
