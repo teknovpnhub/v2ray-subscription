@@ -1,4 +1,4 @@
-#masque
+#ایرانسل
 aether://162.159.198.189:443?protocol=masque&scan=balanced&ip=v4&transport=h2#Server B1
 aether://162.159.198.173:443?protocol=masque&scan=balanced&ip=v4&transport=h2#Server B2
 aether://162.159.198.217:443?protocol=masque&scan=balanced&ip=v4&transport=h2#Server B3
