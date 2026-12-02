@@ -1,3 +1,4 @@
+#servers1
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpEVmx0LU9lQVY0UmlMTXdUOWUwVDcybm5GdE1HMlczbw@S23.fusetea.ir:2089#Server A1 🇩🇪
 vless://148917bd-0b37-42b8-98f4-aa94ca73e75a@179.255.190.88:443?encryption=none&flow=xtls-rprx-vision&pbk=tp7awfnKLbhIDkdYlT7Avf-SfUwt7ncX5oyWS5wQmR0&security=reality&sid=065861068f65e954&sni=travel.yandex.ru&spx=%2Ff7c013fcb5d01da&type=tcp&fp=safari#Server A2 🇮🇹
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.16.102:5555#Server A3 🇯🇵
