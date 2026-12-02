@@ -1,4 +1,4 @@
-nima ---src servers1.txt,wireguard.txt
+nima #| src: servers1.txt,wireguard.txt
 testtest #| src: aether.txt,masque.txt,wireguard.txt
 ehsan #404.8.3 wireguard.txt,aether.txt
 soheyl #405.9.9 | src: masque.txt,wireguard.txt

@@ -230,7 +230,7 @@
     "mm"
   ],
   "lines": {
-    "nima": "nima servers1.txt,wireguard.txt",
+    "nima": "nima #| src: servers1.txt,wireguard.txt",
     "testtest": "testtest #| src: aether.txt,masque.txt,wireguard.txt",
     "ehsan": "ehsan #404.8.3 wireguard.txt,aether.txt",
     "soheyl": "soheyl #405.9.9 | src: masque.txt,wireguard.txt",
@@ -459,5 +459,5 @@
     "azmun": "azmun #404.4.29",
     "mm": "🚫mm"
   },
-  "timestamp": "2026-12-02 19:24"
+  "timestamp": "2026-12-02 19:25"
 }
