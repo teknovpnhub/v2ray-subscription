@@ -1,4 +1,4 @@
-#wireguard
+#همراه‌اول
 aether://162.159.192.237:859?protocol=wg&scan=balanced&ip=v4#Server C1
 aether://162.159.192.225:1010?protocol=wg&scan=balanced&ip=v4#Server C2
 aether://188.114.99.26:942?protocol=wg&scan=balanced&ip=v4#Server C3
