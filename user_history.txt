@@ -1,3 +1,23 @@
+hamed.ayubi | manual_change | Changes:
+- hamed.ayubi #405.5.11 | src: aether.txt,masque.txt,wireguard.txt,servers1.txt
+?                                         -----------
+
++ hamed.ayubi #405.5.11 | src: aether.txt,wireguard.txt,servers1.txt [Note: 405.5.11 | src: aether.txt,wireguard.txt,servers1.txt] | 2026-12-02 18:37
+
+customer154 | manual_change | Changes:
+- customer154 #405.9.7 | src: aether.txt,masque.txt
+?                                        ^ ^^^^
+
++ customer154 #405.9.7 | src: aether.txt,wireguard.txt
+?                                        ^^^^^^ ^^
+ [Note: 405.9.7 | src: aether.txt,wireguard.txt] | 2026-12-02 18:37
+
+soheyl | manual_change | Changes:
+- soheyl #405.9.9 | src: masque.txt,wireguard.txt,aether.txt
+?                                                -----------
+
++ soheyl #405.9.9 | src: masque.txt,wireguard.txt [Note: 405.9.9 | src: masque.txt,wireguard.txt] | 2026-12-02 18:37
+
 customer119 | manual_delete | User manually removed [Note: 405.9.7 ---src servers1.txt] | 2026-12-02 17:38
 
 customer160 | added | [Note: 405.9.11] | 2026-12-02 12:35
