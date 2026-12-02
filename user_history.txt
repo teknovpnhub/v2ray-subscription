@@ -1,3 +1,5 @@
+testtest | manual_delete | User manually removed | 2026-12-02 18:41
+
 hamed.ayubi | manual_change | Changes:
 - hamed.ayubi #405.5.11 | src: aether.txt,masque.txt,wireguard.txt,servers1.txt
 ?                                         -----------
