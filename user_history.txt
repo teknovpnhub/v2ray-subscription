@@ -1,3 +1,7 @@
+customer111 | manual_change | Changes:
+- customer111 #405.8.18 | src: masque.txt,aether.txt
++ customer111 #405.8.18 [Note: 405.8.18] | 2026-12-09 10:57
+
 jafar | manual_delete | User manually removed | 2026-12-08 19:08
 
 customer1641 | renamed | to customer165 [Note: 405.9.17] | 2026-12-08 11:18
@@ -246,21 +250,9 @@ customer156 | added | [Note: 405.9.8] | 2026-11-29 13:23
 
 customer155 | added | [Note: 405.9.8] | 2026-11-29 12:32
 
-customer110 | unblocked | [Note: 405.9.7] | 2026-11-28 22:40
-
-customer110 | manual_delete | User manually removed [Note: 405.9.7] | 2026-11-28 22:40
-
-bahman.hasanlu | unblocked | [Note: 405.9.7] | 2026-11-28 18:48
-
-bahman.hasanlu | manual_delete | User manually removed [Note: 405.9.7] | 2026-11-28 18:48
-
 customer119 | unblocked | [Note: 405.9.7 | blocked 2026-11-28] | 2026-11-28 17:13
 
 customer119 | manual_delete | User manually removed [Note: 405.9.7 | blocked 2026-11-28] | 2026-11-28 17:13
-
-customer154 | added | [Note: 405.9.7 ---src aether.txt,masque.txt] | 2026-11-28 17:00
-
-customer34 | manual_delete | User manually removed [Note: 405.8.10 ---src servers1.txt] | 2026-11-28 16:29
 
 javadi | unblocked | [Note: 405.9.7 | blocked 2026-11-28] | 2026-11-28 13:40
 
@@ -277,86 +269,6 @@ meysam.bampuri | manual_delete | User manually removed [Note: 405.5.11 | src: ma
 aliasghar.z | unblocked | [Note: 405.9.7 | blocked 2026-11-28] | 2026-11-28 11:14
 
 aliasghar.z | manual_delete | User manually removed [Note: 405.9.7 | blocked 2026-11-28] | 2026-11-28 11:14
-
-customer63 | blocked | | blocked 2026-11-28 [Note: 405.7.25] | 2026-11-28 03:22
-
-customer109 | blocked | | blocked 2026-11-28 [Note: 405.7.25] | 2026-11-28 03:22
-
-customer110 | blocked | | blocked 2026-11-28 [Note: 405.7.25] | 2026-11-28 03:22
-
-customer112 | blocked | | blocked 2026-11-28 [Note: 405.7.25] | 2026-11-28 03:22
-
-javadi | blocked | | blocked 2026-11-28 [Note: 405.7.25] | 2026-11-28 03:22
-
-customer58 | blocked | | blocked 2026-11-28 [Note: 405.7.25] | 2026-11-28 03:22
-
-customer113 | blocked | | blocked 2026-11-28 [Note: 405.7.26] | 2026-11-28 03:22
-
-customer114 | blocked | | blocked 2026-11-28 [Note: 405.7.26] | 2026-11-28 03:22
-
-customer115 | blocked | | blocked 2026-11-28 [Note: 405.7.26] | 2026-11-28 03:22
-
-bahman.hasanlu | blocked | | blocked 2026-11-28 [Note: 405.7.26] | 2026-11-28 03:22
-
-customer116 | blocked | | blocked 2026-11-28 [Note: 405.7.26] | 2026-11-28 03:22
-
-customer117 | blocked | | blocked 2026-11-28 [Note: 405.7.26] | 2026-11-28 03:22
-
-customer118 | blocked | | blocked 2026-11-28 [Note: 405.7.26] | 2026-11-28 03:22
-
-aliasghar.z | blocked | | blocked 2026-11-28 [Note: 405.7.27] | 2026-11-28 03:22
-
-customer119 | blocked | | blocked 2026-11-28 [Note: 405.7.29] | 2026-11-28 03:22
-
-customer120 | blocked | | blocked 2026-11-28 [Note: 405.7.29] | 2026-11-28 03:22
-
-customer121 | blocked | | blocked 2026-11-28 [Note: 405.7.30] | 2026-11-28 03:22
-
-customer122 | blocked | | blocked 2026-11-28 [Note: 405.7.30] | 2026-11-28 03:22
-
-customer61 | blocked | | blocked 2026-11-28 [Note: 405.7.30] | 2026-11-28 03:22
-
-customer123 | blocked | | blocked 2026-11-28 [Note: 405.7.30] | 2026-11-28 03:22
-
-customer119 | manual_delete | User manually removed [Note: 405.7.29] | 2026-11-28 03:22
-
-customer109 | manual_delete | User manually removed [Note: 405.7.25] | 2026-11-28 03:22
-
-customer58 | manual_delete | User manually removed [Note: 405.7.25] | 2026-11-28 03:22
-
-customer115 | manual_delete | User manually removed [Note: 405.7.26] | 2026-11-28 03:22
-
-customer116 | manual_delete | User manually removed [Note: 405.7.26] | 2026-11-28 03:22
-
-customer110 | manual_delete | User manually removed [Note: 405.7.25] | 2026-11-28 03:22
-
-customer114 | manual_delete | User manually removed [Note: 405.7.26] | 2026-11-28 03:22
-
-customer113 | manual_delete | User manually removed [Note: 405.7.26] | 2026-11-28 03:22
-
-customer117 | manual_delete | User manually removed [Note: 405.7.26] | 2026-11-28 03:22
-
-customer122 | manual_delete | User manually removed [Note: 405.7.30] | 2026-11-28 03:22
-
-bahman.hasanlu | manual_delete | User manually removed [Note: 405.7.26] | 2026-11-28 03:22
-
-customer123 | manual_delete | User manually removed [Note: 405.7.30] | 2026-11-28 03:22
-
-customer118 | manual_delete | User manually removed [Note: 405.7.26] | 2026-11-28 03:22
-
-customer121 | manual_delete | User manually removed [Note: 405.7.30] | 2026-11-28 03:22
-
-aliasghar.z | manual_delete | User manually removed [Note: 405.7.27] | 2026-11-28 03:22
-
-customer63 | manual_delete | User manually removed [Note: 405.7.25] | 2026-11-28 03:22
-
-javadi | manual_delete | User manually removed [Note: 405.7.25] | 2026-11-28 03:22
-
-customer120 | manual_delete | User manually removed [Note: 405.7.29] | 2026-11-28 03:22
-
-customer61 | manual_delete | User manually removed [Note: 405.7.30] | 2026-11-28 03:22
-
-customer112 | manual_delete | User manually removed [Note: 405.7.25] | 2026-11-28 03:22
 
 afshin1 | blocked | | blocked 2026-11-26 [Note: 405.9.4 | src: servers1.txt] | 2026-11-26 23:17
 
