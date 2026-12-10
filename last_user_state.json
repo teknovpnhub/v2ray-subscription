@@ -1,7 +1,8 @@
 {
   "usernames": [
-    "customer167",
+    "alrostam",
     "customer166",
+    "customer167",
     "customer111",
     "jafar",
     "customer165",
@@ -84,7 +85,6 @@
     "reza.khani",
     "customer147",
     "fazlalizade",
-    "alrostam",
     "customer108",
     "babak.zare",
     "hadi.mohammadi",
@@ -237,8 +237,9 @@
     "mm"
   ],
   "lines": {
-    "customer167": "customer167 #405.9.19",
-    "customer166": "customer166 #405.9.18",
+    "alrostam": "alrostam #405.9.19",
+    "customer166": "customer166 #405.9.17",
+    "customer167": "customer167 #405.9.18",
     "customer111": "customer111 #405.8.18",
     "jafar": "jafar #| src: masque.txt,wireguard.txt,aether.txt,servers1.txt",
     "customer165": "customer165 #405.9.17",
@@ -321,7 +322,6 @@
     "reza.khani": "reza.khani #405.8.30",
     "customer147": "customer147 #405.8.30",
     "fazlalizade": "fazlalizade #405.8.30",
-    "alrostam": "🚫alrostam #405.7.18 | blocked 2026-11-21",
     "customer108": "🚫customer108 #405.7.19 | blocked 2026-11-21",
     "babak.zare": "🚫babak.zare #405.7.21 | blocked 2026-11-21",
     "hadi.mohammadi": "🚫hadi.mohammadi #405.7.19 | blocked 2026-11-21",
@@ -473,5 +473,5 @@
     "azmun": "azmun #404.4.29",
     "mm": "🚫mm"
   },
-  "timestamp": "2026-12-10 04:49"
+  "timestamp": "2026-12-10 17:04"
 }

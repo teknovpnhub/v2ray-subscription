@@ -23,7 +23,6 @@ customer63 #405.7.25 | blocked 2026-11-28
 customer61 #405.7.30 | blocked 2026-11-28
 customer112 #405.7.25 | blocked 2026-11-28
 afshin1 #405.9.4 | blocked 2026-11-26 | src: servers1.txt
-alrostam #405.7.18 | blocked 2026-11-21
 customer108 #405.7.19 | blocked 2026-11-21
 babak.zare #405.7.21 | blocked 2026-11-21
 hadi.mohammadi #405.7.19 | blocked 2026-11-21
