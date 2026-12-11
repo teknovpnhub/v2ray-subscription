@@ -1,3 +1,79 @@
+customer83 | blocked | | blocked 2026-12-11 [Note: 405.8.10] | 2026-12-11 22:49
+
+bita | blocked | | blocked 2026-12-11 [Note: 405.8.10] | 2026-12-11 22:49
+
+customer89 | blocked | | blocked 2026-12-11 [Note: 405.8.10] | 2026-12-11 22:49
+
+customer132 | blocked | | blocked 2026-12-11 [Note: 405.8.10] | 2026-12-11 22:49
+
+customer133 | blocked | | blocked 2026-12-11 [Note: 405.8.10] | 2026-12-11 22:49
+
+hasan.rasuli | blocked | | blocked 2026-12-11 [Note: 405.8.11] | 2026-12-11 22:49
+
+ehsan1 | blocked | | blocked 2026-12-11 [Note: 405.8.11] | 2026-12-11 22:49
+
+customer88 | blocked | | blocked 2026-12-11 [Note: 405.8.11] | 2026-12-11 22:49
+
+customer134 | blocked | | blocked 2026-12-11 [Note: 405.8.12] | 2026-12-11 22:49
+
+customer135 | blocked | | blocked 2026-12-11 [Note: 405.8.12] | 2026-12-11 22:49
+
+ansarifard | blocked | | blocked 2026-12-11 [Note: 405.8.13] | 2026-12-11 22:49
+
+customer136 | blocked | | blocked 2026-12-11 [Note: 405.8.14] | 2026-12-11 22:49
+
+customer137 | blocked | | blocked 2026-12-11 [Note: 405.8.14] | 2026-12-11 22:49
+
+customer71 | blocked | | blocked 2026-12-11 [Note: 405.8.14] | 2026-12-11 22:49
+
+tes1 | removed | User deleted | 2026-12-11 22:49
+
+fadayi | blocked | | blocked 2026-12-11 [Note: 405.8.9] | 2026-12-11 22:49
+
+customer128 | blocked | | blocked 2026-12-11 [Note: 405.8.5 | src: masque.txt,servers.txt] | 2026-12-11 22:49
+
+customer23 | blocked | | blocked 2026-12-11 [Note: 405.8.7 | src: servers1.txt] | 2026-12-11 22:49
+
+customer66 | blocked | | blocked 2026-12-11 [Note: 405.8.2 | src: servers1.txt] | 2026-12-11 22:49
+
+customer137 | manual_delete | User manually removed [Note: 405.8.14] | 2026-12-11 22:49
+
+fadayi | manual_delete | User manually removed [Note: 405.8.9] | 2026-12-11 22:49
+
+customer83 | manual_delete | User manually removed [Note: 405.8.10] | 2026-12-11 22:49
+
+customer66 | manual_delete | User manually removed [Note: 405.8.2 | src: servers1.txt] | 2026-12-11 22:49
+
+customer89 | manual_delete | User manually removed [Note: 405.8.10] | 2026-12-11 22:49
+
+hasan.rasuli | manual_delete | User manually removed [Note: 405.8.11] | 2026-12-11 22:49
+
+ansarifard | manual_delete | User manually removed [Note: 405.8.13] | 2026-12-11 22:49
+
+tes1 | manual_delete | User manually removed | 2026-12-11 22:49
+
+customer136 | manual_delete | User manually removed [Note: 405.8.14] | 2026-12-11 22:49
+
+bita | manual_delete | User manually removed [Note: 405.8.10] | 2026-12-11 22:49
+
+customer88 | manual_delete | User manually removed [Note: 405.8.11] | 2026-12-11 22:49
+
+customer71 | manual_delete | User manually removed [Note: 405.8.14] | 2026-12-11 22:49
+
+customer133 | manual_delete | User manually removed [Note: 405.8.10] | 2026-12-11 22:49
+
+ehsan1 | manual_delete | User manually removed [Note: 405.8.11] | 2026-12-11 22:49
+
+customer23 | manual_delete | User manually removed [Note: 405.8.7 | src: servers1.txt] | 2026-12-11 22:49
+
+customer132 | manual_delete | User manually removed [Note: 405.8.10] | 2026-12-11 22:49
+
+customer128 | manual_delete | User manually removed [Note: 405.8.5 | src: masque.txt,servers.txt] | 2026-12-11 22:49
+
+customer134 | manual_delete | User manually removed [Note: 405.8.12] | 2026-12-11 22:49
+
+customer135 | manual_delete | User manually removed [Note: 405.8.12] | 2026-12-11 22:49
+
 alrostam | unblocked | [Note: 405.9.19 | blocked 2026-11-21] | 2026-12-10 17:04
 
 alrostam | manual_delete | User manually removed [Note: 405.9.19 | blocked 2026-11-21] | 2026-12-10 17:04
@@ -146,46 +222,6 @@ customer120 | unblocked | [Note: 405.9.10] | 2026-12-01 17:40
 
 customer120 | manual_delete | User manually removed [Note: 405.9.10] | 2026-12-01 17:40
 
-habib.mojallal | manual_delete | User manually removed [Note: 404.7.25 ---src servers1.txt] | 2026-11-30 23:01
-
-customer66 | manual_delete | User manually removed [Note: 405.8.2 ---src servers1.txt] | 2026-11-30 23:01
-
-customer23 | manual_delete | User manually removed [Note: 405.8.7 ---src servers1.txt] | 2026-11-30 23:01
-
-ehsan | manual_change | Changes:
-- ehsan #404.8.3
-+ ehsan #404.8.3 masque.txt,wireguard.txt,aether.txt [Note: 404.8.3 masque.txt,wireguard.txt,aether.txt] | 2026-11-30 22:52
-
-customer154 | manual_delete | User manually removed [Note: 405.9.7 ---src aether.txt,masque.txt] | 2026-11-30 22:52
-
-soheyl | manual_delete | User manually removed [Note: 405.9.9 ---src masque.txt,wireguard.txt,aether.txt] | 2026-11-30 22:52
-
-hamed.ayubi | manual_delete | User manually removed [Note: 405.5.11 ---src aether.txt,masque.txt,wireguard.txt,servers1.txt] | 2026-11-30 22:52
-
-javad | manual_delete | User manually removed | 2026-11-30 22:52
-
-customer111 | manual_delete | User manually removed [Note: 405.8.18 ---src masque.txt,aether.txt] | 2026-11-30 22:52
-
-jafar | manual_delete | User manually removed | 2026-11-30 22:52
-
-customer157 | manual_delete | User manually removed [Note: 405.9.8 ---src masque.txt,aether.txt] | 2026-11-30 22:52
-
-customer128 | manual_delete | User manually removed [Note: 405.8.5 ---src masque.txt,servers.txt] | 2026-11-30 22:52
-
-a.reza | manual_delete | User manually removed | 2026-11-30 22:52
-
-jafar | manual_delete | User manually removed | 2026-11-30 19:28
-
-soheyl | manual_delete | User manually removed [Note: 405.9.9 ---src servers1.txt,masque.txt] | 2026-11-30 19:23
-
-javad | manual_change | Changes:
-- javad #| src: wireguard.txt,aether.txt,masque.txt
-+ javad | 2026-11-30 18:28
-
-jafar | manual_change | Changes:
-- jafar #| src: aether.txt,masque.txt,wireguard.txt
-+ jafar | 2026-11-30 18:28
-
 ehsan | manual_change | Changes:
 - ehsan #404.8.3 | src: wireguard.txt,aether.txt,masque.txt
 + ehsan #404.8.3 [Note: 404.8.3] | 2026-11-30 18:28
@@ -202,10 +238,6 @@ customer66 | manual_change | Changes:
 - customer66 #405.8.2 | src: servers1.txt
 + customer66 #405.8.2 [Note: 405.8.2] | 2026-11-30 18:10
 
-meysam.bampuri | manual_change | Changes:
-- meysam.bampuri #| src: masque.txt,wireguard.txt
-+ meysam.bampuri | 2026-11-30 18:10
-
 customer23 | manual_change | Changes:
 - customer23 #405.8.7 | src: servers1.txt
 + customer23 #405.8.7 [Note: 405.8.7] | 2026-11-30 18:10
@@ -217,10 +249,6 @@ habib.mojallal | manual_change | Changes:
 soheyl | manual_change | Changes:
 - soheyl #405.9.9 | src: aether.txt,masque.txt
 + soheyl #405.9.9 [Note: 405.9.9] | 2026-11-30 18:10
-
-a.reza | manual_change | Changes:
-- a.reza #| src: masque.txt,aether.txt
-+ a.reza # | 2026-11-30 18:10
 
 customer128 | manual_change | Changes:
 - customer128 #405.8.5 | src: masque.txt,servers.txt
@@ -237,14 +265,6 @@ customer154 | manual_change | Changes:
 customer157 | manual_change | Changes:
 - customer157 #405.9.8 | src: masque.txt,aether.txt
 + customer157 #405.9.8 [Note: 405.9.8] | 2026-11-30 18:10
-
-sajad.samadzade | unblocked | [Note: 405.9.9] | 2026-11-30 17:40
-
-sajad.samadzade | manual_delete | User manually removed [Note: 405.9.9] | 2026-11-30 17:40
-
-soheyl | added | [Note: 405.9.9 ---src aether.txt,masque.txt] | 2026-11-30 17:33
-
-customer158 | added | [Note: 405.9.9] | 2026-11-30 11:17
 
 customer1561 | renamed | to customer157 [Note: 405.9.8 #405.9.8 | src: masque.txt,aether.txt] | 2026-11-29 18:10
 
