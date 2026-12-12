@@ -1,5 +1,6 @@
 {
   "usernames": [
+    "customer87",
     "customer132",
     "customer89",
     "customer137",
@@ -143,7 +144,6 @@
     "customer81",
     "customer82",
     "customer84",
-    "customer87",
     "customer86",
     "vip1",
     "customer67",
@@ -236,6 +236,7 @@
     "mm"
   ],
   "lines": {
+    "customer87": "customer87 #405.9.21",
     "customer132": "🚫customer132 #405.8.10 | blocked 2026-12-11",
     "customer89": "🚫customer89 #405.8.10 | blocked 2026-12-11",
     "customer137": "🚫customer137 #405.8.14 | blocked 2026-12-11",
@@ -379,7 +380,6 @@
     "customer81": "🚫customer81 #405.6.29 | blocked 2026-10-31",
     "customer82": "🚫customer82 #405.6.30 | blocked 2026-10-31",
     "customer84": "🚫customer84 #405.6.30 | blocked 2026-10-31",
-    "customer87": "🚫customer87 #405.6.31 | blocked 2026-10-31",
     "customer86": "🚫customer86 #405.6.31 | blocked 2026-10-31",
     "vip1": "vip1 #| src: servers1.txt",
     "customer67": "🚫customer67 #405.6.18 | blocked 2026-10-24",
@@ -471,5 +471,5 @@
     "azmun": "azmun #404.4.29",
     "mm": "🚫mm"
   },
-  "timestamp": "2026-12-12 05:43"
+  "timestamp": "2026-12-12 17:50"
 }
