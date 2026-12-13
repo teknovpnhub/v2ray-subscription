@@ -1,4 +1,4 @@
-customer128 #405.9.22 ---src wireguard.txt,servers1.txt
+customer128 #405.9.22 | src: wireguard.txt,servers1.txt
 customer166 #405.9.17 | src: servers1.txt
 customer66 #405.9.22 | src: servers1.txt
 ehsan1 #405.9.21
