@@ -1,5 +1,6 @@
 {
   "usernames": [
+    "molayi",
     "customer168",
     "customer128",
     "customer166",
@@ -29,7 +30,6 @@
     "mohammad.panahi",
     "customer85",
     "customer164",
-    "molayi",
     "customer69",
     "customer126",
     "ruyin",
@@ -237,6 +237,7 @@
     "mm"
   ],
   "lines": {
+    "molayi": "🚫molayi #405.9.14 | blocked 2026-12-13",
     "customer168": "customer168 #405.9.22",
     "customer128": "customer128 #405.9.22 | src: wireguard.txt,servers1.txt",
     "customer166": "customer166 #405.9.17 | src: servers1.txt",
@@ -266,7 +267,6 @@
     "mohammad.panahi": "mohammad.panahi #405.9.16",
     "customer85": "customer85 #405.9.14",
     "customer164": "customer164 #405.9.14",
-    "molayi": "molayi #405.9.14",
     "customer69": "🚫customer69 #405.8.3 | blocked 2026-12-05",
     "customer126": "🚫customer126 #405.8.4 | blocked 2026-12-05",
     "ruyin": "🚫ruyin #405.8.2 | blocked 2026-12-05",
@@ -473,5 +473,5 @@
     "azmun": "azmun #404.4.29",
     "mm": "🚫mm"
   },
-  "timestamp": "2026-12-13 18:58"
+  "timestamp": "2026-12-13 19:04"
 }
