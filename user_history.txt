@@ -1,3 +1,7 @@
+customer128 | unblocked | [Note: 405.9.22 ---src masque.txt,servers1.txt] | 2026-12-13 18:16
+
+customer128 | manual_delete | User manually removed [Note: 405.9.22 ---src masque.txt,servers1.txt] | 2026-12-13 18:16
+
 customer166 | manual_delete | User manually removed [Note: 405.9.17 ---src servers1.txt] | 2026-12-13 18:04
 
 customer66 | unblocked | [Note: 405.9.22 ---src servers1.txt] | 2026-12-13 17:26

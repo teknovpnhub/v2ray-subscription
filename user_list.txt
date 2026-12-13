@@ -1,3 +1,4 @@
+customer128 #405.9.22 | src: masque.txt,servers1.txt
 customer166 #405.9.17 | src: servers1.txt
 customer66 #405.9.22 | src: servers1.txt
 ehsan1 #405.9.21
@@ -15,7 +16,6 @@ customer87 #405.9.21
 🚫customer83 #405.8.10 | blocked 2026-12-11
 🚫customer136 #405.8.14 | blocked 2026-12-11
 🚫customer134 #405.8.12 | blocked 2026-12-11
-🚫customer128 ---ub #405.9.22 ---src masque.txt,servers1.txt
 🚫customer135 #405.8.12 | blocked 2026-12-11
 🚫customer23 #405.8.7 | blocked 2026-12-11 | src: servers1.txt
 alrostam #405.9.19
