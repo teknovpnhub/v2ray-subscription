@@ -1,8 +1,8 @@
 {
   "usernames": [
+    "molayi",
     "hasan.rasuli",
     "customer133",
-    "molayi",
     "customer168",
     "customer128",
     "customer166",
@@ -237,9 +237,9 @@
     "mm"
   ],
   "lines": {
+    "molayi": "molayi #405.9.14",
     "hasan.rasuli": "hasan.rasuli #405.9.23",
     "customer133": "customer133 #405.9.22",
-    "molayi": "🚫molayi #405.9.14 | blocked 2026-12-13",
     "customer168": "customer168 #405.9.22",
     "customer128": "customer128 #405.9.22 | src: wireguard.txt,servers1.txt",
     "customer166": "customer166 #405.9.17 | src: servers1.txt",
@@ -473,5 +473,5 @@
     "azmun": "azmun #404.4.29",
     "mm": "🚫mm"
   },
-  "timestamp": "2026-12-14 12:01"
+  "timestamp": "2026-12-14 13:08"
 }
