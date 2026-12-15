@@ -1,3 +1,11 @@
+customer83 | unblocked | [Note: 405.9.24] | 2026-12-15 12:23
+
+customer88 | blocked | | blocked 2026-12-15 | 2026-12-15 12:23
+
+customer83 | manual_delete | User manually removed [Note: 405.9.24] | 2026-12-15 12:23
+
+customer88 | manual_delete | User manually removed | 2026-12-15 12:23
+
 customer88 | unblocked | [Note: 405.9.24] | 2026-12-15 12:17
 
 customer88 | manual_delete | User manually removed [Note: 405.9.24] | 2026-12-15 12:17

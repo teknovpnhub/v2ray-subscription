@@ -1,5 +1,6 @@
 {
   "usernames": [
+    "customer83",
     "customer88",
     "customer169",
     "molayi",
@@ -18,7 +19,6 @@
     "fadayi",
     "ansarifard",
     "customer71",
-    "customer83",
     "customer136",
     "customer134",
     "customer135",
@@ -238,7 +238,8 @@
     "mm"
   ],
   "lines": {
-    "customer88": "customer88 #405.9.24",
+    "customer83": "customer83 #405.9.24",
+    "customer88": "🚫customer88 #| blocked 2026-12-15",
     "customer169": "customer169 #405.9.23",
     "molayi": "molayi #405.9.14",
     "hasan.rasuli": "hasan.rasuli #405.9.23",
@@ -256,7 +257,6 @@
     "fadayi": "🚫fadayi #405.8.9 | blocked 2026-12-11",
     "ansarifard": "🚫ansarifard #405.8.13 | blocked 2026-12-11",
     "customer71": "🚫customer71 #405.8.14 | blocked 2026-12-11",
-    "customer83": "🚫customer83 #405.8.10 | blocked 2026-12-11",
     "customer136": "🚫customer136 #405.8.14 | blocked 2026-12-11",
     "customer134": "🚫customer134 #405.8.12 | blocked 2026-12-11",
     "customer135": "🚫customer135 #405.8.12 | blocked 2026-12-11",
@@ -475,5 +475,5 @@
     "azmun": "azmun #404.4.29",
     "mm": "🚫mm"
   },
-  "timestamp": "2026-12-15 12:17"
+  "timestamp": "2026-12-15 12:23"
 }
