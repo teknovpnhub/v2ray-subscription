@@ -1,21 +1,21 @@
 #ایرانسل
-aether://162.159.198.189:443?protocol=masque&scan=balanced&ip=v4&transport=h2#Server B1
-aether://162.159.198.173:443?protocol=masque&scan=balanced&ip=v4&transport=h2#Server B2
-aether://162.159.198.217:443?protocol=masque&scan=balanced&ip=v4&transport=h2#Server B3
-aether://162.159.198.17:443?protocol=masque&scan=balanced&ip=v4&transport=h2#Server B4
-aether://162.159.198.14:443?protocol=masque&scan=balanced&ip=v4&transport=h2#Server B5
-aether://162.159.198.97:443?protocol=masque&scan=balanced&ip=v4&transport=h2#Server B6
-aether://162.159.198.71:443?protocol=masque&scan=balanced&ip=v4&transport=h2#Server B7
-aether://162.159.198.194:443?protocol=masque&scan=balanced&ip=v4&transport=h2#Server B8
-aether://162.159.198.130:443?protocol=masque&scan=balanced&ip=v4&transport=h2#Server B9
-aether://162.159.198.26:443?protocol=masque&scan=balanced&ip=v4&transport=h2#Server B10
-aether://162.159.198.116:443?protocol=masque&scan=balanced&ip=v4&transport=h2#Server B11
-aether://162.159.198.127:443?protocol=masque&scan=balanced&ip=v4&transport=h2#Server B12
-aether://162.159.198.44:443?protocol=masque&scan=balanced&ip=v4&transport=h2#Server B13
-aether://162.159.198.104:443?protocol=masque&scan=balanced&ip=v4&transport=h2#Server B14
-aether://162.159.198.84:443?protocol=masque&scan=balanced&ip=v4&transport=h2#Server B15
-aether://162.159.198.136:443?protocol=masque&scan=balanced&ip=v4&transport=h2#Server B16
-aether://162.159.198.244:443?protocol=masque&scan=balanced&ip=v4&transport=h2#Server B17
-aether://162.159.198.236:443?protocol=masque&scan=balanced&ip=v4&transport=h2#Server B18
-aether://162.159.198.205:443?protocol=masque&scan=balanced&ip=v4&transport=h2#Server B19
-aether://162.159.198.197:443?protocol=masque&scan=balanced&ip=v4&transport=h2#Server B20
+aether://162.159.199.62:443?protocol=masque&scan=balanced&ip=v4&transport=h2#ir1
+aether://162.159.199.150:443?protocol=masque&scan=balanced&ip=v4&transport=h2#ir2
+aether://162.159.199.62:443?protocol=masque&scan=balanced&ip=v4&transport=h2#ir3
+aether://162.159.199.62:443?protocol=masque&scan=balanced&ip=v4&transport=h2#ir4
+aether://162.159.199.62:443?protocol=masque&scan=balanced&ip=v4&transport=h2#ir5
+aether://162.159.199.191:443?protocol=masque&scan=balanced&ip=v4&transport=h2#ir6
+aether://162.159.199.85:443?protocol=masque&scan=balanced&ip=v4&transport=h2#ir7
+aether://162.159.199.152:443?protocol=masque&scan=balanced&ip=v4&transport=h2#ir8
+aether://162.159.199.132:443?protocol=masque&scan=balanced&ip=v4&transport=h2#ir9
+aether://162.159.199.62:443?protocol=masque&scan=balanced&ip=v4&transport=h2#ir10
+aether://162.159.199.178:443?protocol=masque&scan=balanced&ip=v4&transport=h2#ir11
+aether://162.159.199.62:443?protocol=masque&scan=balanced&ip=v4&transport=h2#ir12
+aether://162.159.199.62:443?protocol=masque&scan=balanced&ip=v4&transport=h2#ir13
+aether://162.159.199.107:443?protocol=masque&scan=balanced&ip=v4&transport=h2#ir14
+aether://162.159.199.210:443?protocol=masque&scan=balanced&ip=v4&transport=h2#ir15
+aether://162.159.199.62:443?protocol=masque&scan=balanced&ip=v4&transport=h2#ir16
+aether://162.159.199.150:443?protocol=masque&scan=balanced&ip=v4&transport=h2#ir17
+aether://162.159.199.150:443?protocol=masque&scan=balanced&ip=v4&transport=h2#ir18
+aether://162.159.199.62:443?protocol=masque&scan=balanced&ip=v4&transport=h2#ir19
+aether://162.159.199.150:443?protocol=masque&scan=balanced&ip=v4&transport=h2#ir20
