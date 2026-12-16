@@ -1,3 +1,7 @@
+customer89 | unblocked | [Note: 405.9.25] | 2026-12-16 17:13
+
+customer89 | manual_delete | User manually removed [Note: 405.9.25] | 2026-12-16 17:13
+
 customer171 | added | [Note: 405.9.24] | 2026-12-15 17:18
 
 customer170 | added | [Note: 405.9.24] | 2026-12-15 13:23
@@ -169,76 +173,6 @@ customer1641 | auto_renamed | Automatically renamed from customer164 due to dupl
 mohammad.panahi | unblocked | [Note: 405.9.16] | 2026-12-07 18:02
 
 mohammad.panahi | manual_delete | User manually removed [Note: 405.9.16] | 2026-12-07 18:02
-
-customer85 | unblocked | [Note: 405.9.14] | 2026-12-05 17:39
-
-customer85 | manual_delete | User manually removed [Note: 405.9.14] | 2026-12-05 17:39
-
-customer164 | added | [Note: 405.9.14] | 2026-12-05 17:12
-
-molayi | unblocked | [Note: 405.9.14] | 2026-12-05 13:24
-
-molayi | manual_delete | User manually removed [Note: 405.9.14] | 2026-12-05 13:24
-
-salamzade | blocked | | blocked 2026-12-05 [Note: 405.8.2] | 2026-12-05 02:42
-
-shokrzade | blocked | | blocked 2026-12-05 [Note: 405.8.2] | 2026-12-05 02:42
-
-customer124 | blocked | | blocked 2026-12-05 [Note: 405.8.2] | 2026-12-05 02:42
-
-customer69 | blocked | | blocked 2026-12-05 [Note: 405.8.3] | 2026-12-05 02:42
-
-sajjad.noruzi | blocked | | blocked 2026-12-05 [Note: 405.8.4] | 2026-12-05 02:42
-
-customer126 | blocked | | blocked 2026-12-05 [Note: 405.8.4] | 2026-12-05 02:42
-
-customer127 | blocked | | blocked 2026-12-05 [Note: 405.8.5] | 2026-12-05 02:42
-
-customer129 | blocked | | blocked 2026-12-05 [Note: 405.8.6] | 2026-12-05 02:42
-
-customer130 | blocked | | blocked 2026-12-05 [Note: 405.8.7] | 2026-12-05 02:42
-
-mohammad.panahi | blocked | | blocked 2026-12-05 [Note: 405.8.9] | 2026-12-05 02:42
-
-customer85 | blocked | | blocked 2026-12-05 [Note: 405.8.9] | 2026-12-05 02:42
-
-customer131 | blocked | | blocked 2026-12-05 [Note: 405.8.9] | 2026-12-05 02:42
-
-mahya | blocked | | blocked 2026-12-05 [Note: 405.8.14] | 2026-12-05 02:42
-
-molayi | blocked | | blocked 2026-12-05 [Note: 405.8.3] | 2026-12-05 02:42
-
-ruyin | blocked | | blocked 2026-12-05 [Note: 405.8.2] | 2026-12-05 02:42
-
-customer69 | manual_delete | User manually removed [Note: 405.8.3] | 2026-12-05 02:42
-
-ruyin | manual_delete | User manually removed [Note: 405.8.2] | 2026-12-05 02:42
-
-customer126 | manual_delete | User manually removed [Note: 405.8.4] | 2026-12-05 02:42
-
-customer131 | manual_delete | User manually removed [Note: 405.8.9] | 2026-12-05 02:42
-
-customer127 | manual_delete | User manually removed [Note: 405.8.5] | 2026-12-05 02:42
-
-molayi | manual_delete | User manually removed [Note: 405.8.3] | 2026-12-05 02:42
-
-customer85 | manual_delete | User manually removed [Note: 405.8.9] | 2026-12-05 02:42
-
-customer124 | manual_delete | User manually removed [Note: 405.8.2] | 2026-12-05 02:42
-
-mohammad.panahi | manual_delete | User manually removed [Note: 405.8.9] | 2026-12-05 02:42
-
-customer129 | manual_delete | User manually removed [Note: 405.8.6] | 2026-12-05 02:42
-
-salamzade | manual_delete | User manually removed [Note: 405.8.2] | 2026-12-05 02:42
-
-sajjad.noruzi | manual_delete | User manually removed [Note: 405.8.4] | 2026-12-05 02:42
-
-shokrzade | manual_delete | User manually removed [Note: 405.8.2] | 2026-12-05 02:42
-
-customer130 | manual_delete | User manually removed [Note: 405.8.7] | 2026-12-05 02:42
-
-mahya | manual_delete | User manually removed [Note: 405.8.14] | 2026-12-05 02:42
 
 hamed.ayubi | manual_change | Changes:
 - hamed.ayubi #405.5.11 | src: aether.txt,masque.txt,wireguard.txt,servers1.txt
