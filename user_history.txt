@@ -1,3 +1,5 @@
+customer174 | manual_delete | User manually removed [Note: 405.9.26 ---src servers1.txt] | 2026-12-17 20:14
+
 customer174 | added | [Note: 405.9.26] | 2026-12-17 20:09
 
 customer173 | added | [Note: 405.9.26] | 2026-12-17 18:28
