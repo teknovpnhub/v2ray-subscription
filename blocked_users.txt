@@ -1,3 +1,14 @@
+customer92 #405.8.19 | blocked 2026-12-19
+customer97 #405.8.16 | blocked 2026-12-19
+customer140 #405.8.19 | blocked 2026-12-19
+aragi 405.8.17 #| blocked 2026-12-19
+customer138 #405.8.16 | blocked 2026-12-19
+customer76 #405.8.20 | blocked 2026-12-19
+habib.mojallal #404.8.25 | blocked 2026-12-19 | src: servers1.txt
+customer141 #405.8.21 | blocked 2026-12-19
+customer93 #405.8.18 | blocked 2026-12-19
+customer139 #405.8.16 | blocked 2026-12-19
+customer142 #405.8.23 | blocked 2026-12-19
 customer88 #| blocked 2026-12-15
 customer132 #405.8.10 | blocked 2026-12-11
 customer137 #405.8.14 | blocked 2026-12-11
