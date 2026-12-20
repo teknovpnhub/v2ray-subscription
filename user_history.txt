@@ -1,3 +1,7 @@
+customer97 | renamed | to ebrahim.golizade [Note: 405.9.29] | 2026-12-20 17:41
+
+customer97 | manual_delete | User manually removed [Note: 405.9.29] | 2026-12-20 17:41
+
 customer2 | manual_delete | User manually removed [Note: 405.9.29 ---src servers1.txt] | 2026-12-20 17:34
 
 ansarifard | unblocked | [Note: 405.9.29] | 2026-12-20 17:18
