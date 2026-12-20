@@ -1,4 +1,4 @@
-🚫ebrahim.golizade #405.9.29
+🚫ebrahim.golizade ---ub #405.9.29
 customer2 #405.9.29 | src: servers1.txt
 ansarifard #405.9.29
 habibzade #405.9.29 | src: masque.txt,wireguard.txt,servers1.txt
