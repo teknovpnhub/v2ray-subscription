@@ -245,7 +245,7 @@
     "mm"
   ],
   "lines": {
-    "ebrahim.golizade": "🚫ebrahim.golizade #405.9.29",
+    "ebrahim.golizade": "ebrahim.golizade #405.9.29",
     "customer2": "customer2 #405.9.29 | src: servers1.txt",
     "ansarifard": "ansarifard #405.9.29",
     "habibzade": "habibzade #405.9.29 | src: masque.txt,wireguard.txt,servers1.txt",
@@ -489,5 +489,5 @@
     "azmun": "azmun #404.4.29",
     "mm": "🚫mm"
   },
-  "timestamp": "2026-12-20 17:41"
+  "timestamp": "2026-12-20 17:43"
 }
