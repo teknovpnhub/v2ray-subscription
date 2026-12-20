@@ -1,3 +1,7 @@
+ansarifard | unblocked | [Note: 405.9.29] | 2026-12-20 17:18
+
+ansarifard | manual_delete | User manually removed [Note: 405.9.29] | 2026-12-20 17:18
+
 customer176 | removed | User deleted [Note: 405.9.29 | src: wireguard.txt] | 2026-12-20 13:36
 
 customer176 | manual_delete | User manually removed [Note: 405.9.29 | src: wireguard.txt] | 2026-12-20 13:36
