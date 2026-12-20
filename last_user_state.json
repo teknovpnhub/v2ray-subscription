@@ -1,5 +1,6 @@
 {
   "usernames": [
+    "customer2",
     "ansarifard",
     "habibzade",
     "jafar",
@@ -80,7 +81,6 @@
     "customer157",
     "a.reza",
     "meysam.bampuri",
-    "customer2",
     "sajad.samadzade",
     "shamsollah.sedigi",
     "customer158",
@@ -245,6 +245,7 @@
     "mm"
   ],
   "lines": {
+    "customer2": "customer2 #405.9.29 | src: servers1.txt",
     "ansarifard": "ansarifard #405.9.29",
     "habibzade": "habibzade #405.9.29 | src: masque.txt,wireguard.txt,servers1.txt",
     "jafar": "jafar #| src: : masque.txt,wireguard.txt,aether.txt,servers1.txt",
@@ -325,7 +326,6 @@
     "customer157": "customer157 #405.9.8 | src: masque.txt,aether.txt",
     "a.reza": "a.reza #| src: masque.txt,aether.txt",
     "meysam.bampuri": "meysam.bampuri",
-    "customer2": "customer2 #405.9.3",
     "sajad.samadzade": "sajad.samadzade #405.9.9",
     "shamsollah.sedigi": "shamsollah.sedigi #405.9.9",
     "customer158": "customer158 #405.9.9",
@@ -489,5 +489,5 @@
     "azmun": "azmun #404.4.29",
     "mm": "🚫mm"
   },
-  "timestamp": "2026-12-20 17:18"
+  "timestamp": "2026-12-20 17:34"
 }

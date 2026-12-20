@@ -1,3 +1,4 @@
+customer2 #405.9.29 | src: servers1.txt
 ansarifard #405.9.29
 habibzade #405.9.29 | src: masque.txt,wireguard.txt,servers1.txt
 jafar #| src: : masque.txt,wireguard.txt,aether.txt,servers1.txt
@@ -78,7 +79,6 @@ customer120 #405.9.10
 customer157 #405.9.8 | src: masque.txt,aether.txt
 a.reza #| src: masque.txt,aether.txt
 meysam.bampuri
-customer2 #405.9.29 ---src servers1.txt
 sajad.samadzade #405.9.9
 shamsollah.sedigi #405.9.9
 customer158 #405.9.9

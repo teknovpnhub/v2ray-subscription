@@ -1,3 +1,5 @@
+customer2 | manual_delete | User manually removed [Note: 405.9.29 ---src servers1.txt] | 2026-12-20 17:34
+
 ansarifard | unblocked | [Note: 405.9.29] | 2026-12-20 17:18
 
 ansarifard | manual_delete | User manually removed [Note: 405.9.29] | 2026-12-20 17:18
