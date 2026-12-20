@@ -1,3 +1,7 @@
+jafar | unblocked |  | 2026-12-20 12:57
+
+jafar | manual_delete | User manually removed | 2026-12-20 12:57
+
 jafar | blocked | | blocked 2026-12-20 [Note: | src: masque.txt,wireguard.txt,aether.txt,servers1.txt] | 2026-12-20 12:41
 
 jafar | manual_delete | User manually removed [Note: | src: masque.txt,wireguard.txt,aether.txt,servers1.txt] | 2026-12-20 12:41
