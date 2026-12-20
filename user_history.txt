@@ -1,3 +1,7 @@
+customer176 | removed | User deleted [Note: 405.9.29 | src: wireguard.txt] | 2026-12-20 13:36
+
+customer176 | manual_delete | User manually removed [Note: 405.9.29 | src: wireguard.txt] | 2026-12-20 13:36
+
 customer176 | added | [Note: 405.9.29 ---src wireguard.txt] | 2026-12-20 13:32
 
 habibzade | added | [Note: 405.9.29 ---src masque.txt,wireguard,servers1.txt] | 2026-12-20 13:01

@@ -1,6 +1,5 @@
 {
   "usernames": [
-    "customer176",
     "habibzade",
     "jafar",
     "customer175",
@@ -246,7 +245,6 @@
     "mm"
   ],
   "lines": {
-    "customer176": "customer176 #405.9.29 | src: wireguard.txt",
     "habibzade": "habibzade #405.9.29 | src: masque.txt,wireguard.txt,servers1.txt",
     "jafar": "jafar #| src: : masque.txt,wireguard.txt,aether.txt,servers1.txt",
     "customer175": "customer175 #405.9.28",
@@ -491,5 +489,5 @@
     "azmun": "azmun #404.4.29",
     "mm": "🚫mm"
   },
-  "timestamp": "2026-12-20 13:32"
+  "timestamp": "2026-12-20 13:36"
 }
