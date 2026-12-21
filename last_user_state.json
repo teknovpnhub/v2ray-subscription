@@ -247,7 +247,7 @@
     "mm"
   ],
   "lines": {
-    "customer177": "customer177 #405.9.30",
+    "customer177": "customer177 #405.9.30 | src: masque.txt,wireguard.txt,servers1.txt",
     "customer176": "customer176 #405.9.29",
     "ebrahim.golizade": "ebrahim.golizade #405.9.29",
     "customer2": "customer2 #405.9.29 | src: servers1.txt",
@@ -493,5 +493,5 @@
     "azmun": "azmun #404.4.29",
     "mm": "🚫mm"
   },
-  "timestamp": "2026-12-21 12:57"
+  "timestamp": "2026-12-21 13:14"
 }

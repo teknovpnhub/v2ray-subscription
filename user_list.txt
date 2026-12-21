@@ -1,4 +1,4 @@
-customer177 #405.9.30 ---src masque.txt,wireguard.txt,servers1.txt
+customer177 #405.9.30 | src: masque.txt,wireguard.txt,servers1.txt
 customer176 #405.9.29
 ebrahim.golizade #405.9.29
 customer2 #405.9.29 | src: servers1.txt

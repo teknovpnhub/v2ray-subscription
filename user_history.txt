@@ -1,3 +1,5 @@
+customer177 | manual_delete | User manually removed [Note: 405.9.30 ---src masque.txt,wireguard.txt,servers1.txt] | 2026-12-21 13:14
+
 customer177 | added | [Note: 405.9.30] | 2026-12-21 12:57
 
 customer176 | manual_change | Changes:
