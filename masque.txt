@@ -1,21 +1,21 @@
 #ایرانسل
-aether://162.159.199.62:443?protocol=masque&scan=balanced&ip=v4&transport=h2#Server B1
-aether://162.159.199.150:443?protocol=masque&scan=balanced&ip=v4&transport=h2#Server B2
-aether://162.159.199.62:443?protocol=masque&scan=balanced&ip=v4&transport=h2#Server B3
-aether://162.159.199.62:443?protocol=masque&scan=balanced&ip=v4&transport=h2#Server B4
-aether://162.159.199.62:443?protocol=masque&scan=balanced&ip=v4&transport=h2#Server B5
-aether://162.159.199.191:443?protocol=masque&scan=balanced&ip=v4&transport=h2#Server B6
-aether://162.159.199.85:443?protocol=masque&scan=balanced&ip=v4&transport=h2#Server B7
-aether://162.159.199.152:443?protocol=masque&scan=balanced&ip=v4&transport=h2#Server B8
-aether://162.159.199.132:443?protocol=masque&scan=balanced&ip=v4&transport=h2#Server B9
-aether://162.159.199.62:443?protocol=masque&scan=balanced&ip=v4&transport=h2#Server B10
-aether://162.159.199.178:443?protocol=masque&scan=balanced&ip=v4&transport=h2#Server B11
-aether://162.159.199.62:443?protocol=masque&scan=balanced&ip=v4&transport=h2#Server B12
-aether://162.159.199.62:443?protocol=masque&scan=balanced&ip=v4&transport=h2#Server B13
-aether://162.159.199.107:443?protocol=masque&scan=balanced&ip=v4&transport=h2#Server B14
-aether://162.159.199.210:443?protocol=masque&scan=balanced&ip=v4&transport=h2#Server B15
-aether://162.159.199.62:443?protocol=masque&scan=balanced&ip=v4&transport=h2#Server B16
-aether://162.159.199.150:443?protocol=masque&scan=balanced&ip=v4&transport=h2#Server B17
-aether://162.159.199.150:443?protocol=masque&scan=balanced&ip=v4&transport=h2#Server B18
-aether://162.159.199.62:443?protocol=masque&scan=balanced&ip=v4&transport=h2#Server B19
-aether://162.159.199.150:443?protocol=masque&scan=balanced&ip=v4&transport=h2#Server B20
+aether://162.159.199.62:443?protocol=masque&scan=balanced&ip=v4&transport=h2&sni=www.cloudflare.com#irr20
+aether://162.159.199.93:443?protocol=masque&scan=balanced&ip=v4&transport=h2&sni=www.cloudflare.com#irr19
+aether://162.159.199.191:443?protocol=masque&scan=balanced&ip=v4&transport=h2&sni=www.cloudflare.com#irr18
+aether://162.159.199.51:443?protocol=masque&scan=balanced&ip=v4&transport=h2&sni=www.cloudflare.com#irr17
+aether://162.159.199.253:443?protocol=masque&scan=balanced&ip=v4&transport=h2&sni=www.cloudflare.com#irr16
+aether://162.159.199.178:443?protocol=masque&scan=balanced&ip=v4&transport=h2&sni=www.cloudflare.com#irr15
+aether://162.159.199.62:443?protocol=masque&scan=balanced&ip=v4&transport=h2&sni=www.cloudflare.com#irr14
+aether://162.159.199.62:443?protocol=masque&scan=balanced&ip=v4&transport=h2#irr13
+aether://162.159.199.62:443?protocol=masque&scan=balanced&ip=v4&transport=h2&sni=www.cloudflare.com#irr12
+aether://162.159.199.132:443?protocol=masque&scan=balanced&ip=v4&transport=h2&sni=www.cloudflare.com#irr10
+aether://162.159.199.253:443?protocol=masque&scan=balanced&ip=v4&transport=h2&sni=www.cloudflare.com#irr11
+aether://162.159.199.253:443?protocol=masque&scan=balanced&ip=v4&transport=h2&sni=www.cloudflare.com#irr9
+aether://162.159.199.62:443?protocol=masque&scan=balanced&ip=v4&transport=h2&sni=www.cloudflare.com#irr7
+aether://162.159.199.85:443?protocol=masque&scan=balanced&ip=v4&transport=h2&sni=www.cloudflare.com#irr8
+aether://162.159.199.253:443?protocol=masque&scan=balanced&ip=v4&transport=h2&sni=www.cloudflare.com#irr6
+aether://162.159.199.107:443?protocol=masque&scan=balanced&ip=v4&transport=h2&sni=www.cloudflare.com#irr4
+aether://162.159.199.107:443?protocol=masque&scan=balanced&ip=v4&transport=h2&sni=www.cloudflare.com#irr5
+aether://162.159.199.253:443?protocol=masque&scan=balanced&ip=v4&transport=h2&sni=www.cloudflare.com#irr3
+aether://162.159.199.51:443?protocol=masque&scan=balanced&ip=v4&transport=h2&sni=www.cloudflare.com#irr1
+aether://162.159.199.226:443?protocol=masque&scan=balanced&ip=v4&transport=h2&sni=www.cloudflare.com#irr2
