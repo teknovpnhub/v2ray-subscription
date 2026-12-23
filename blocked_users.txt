@@ -6,7 +6,6 @@ habib.mojallal #404.8.25 | blocked 2026-12-19 | src: servers1.txt
 customer138 #405.8.16 | blocked 2026-12-19
 aragi 405.8.17 #| blocked 2026-12-19
 customer140 #405.8.19 | blocked 2026-12-19
-customer92 #405.8.19 | blocked 2026-12-19
 customer88 #| blocked 2026-12-15
 customer132 #405.8.10 | blocked 2026-12-11
 customer137 #405.8.14 | blocked 2026-12-11
