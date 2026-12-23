@@ -1,3 +1,5 @@
+customer179 | added | [Note: 405.10.2] | 2026-12-23 17:39
+
 customer179 | removed | User deleted [Note: 405.10.1] | 2026-12-22 18:59
 
 customer179 | manual_delete | User manually removed [Note: 405.10.1] | 2026-12-22 18:59
@@ -161,18 +163,6 @@ customer166 | manual_delete | User manually removed [Note: 405.9.17 ---src serve
 customer66 | unblocked | [Note: 405.9.22 ---src servers1.txt] | 2026-12-13 17:26
 
 customer66 | manual_delete | User manually removed [Note: 405.9.22 ---src servers1.txt] | 2026-12-13 17:26
-
-ehsan1 | unblocked | [Note: 405.9.21] | 2026-12-12 21:49
-
-ehsan1 | manual_delete | User manually removed [Note: 405.9.21] | 2026-12-12 21:49
-
-bita | unblocked | [Note: 405.9.21] | 2026-12-12 18:07
-
-bita | manual_delete | User manually removed [Note: 405.9.21] | 2026-12-12 18:07
-
-customer87 | unblocked | [Note: 405.9.21] | 2026-12-12 17:50
-
-customer87 | manual_delete | User manually removed [Note: 405.9.21] | 2026-12-12 17:50
 
 customer128 | blocked | | blocked 2026-12-11 [Note: 405.8.5 | src: masque.txt,servers.txt] | 2026-12-11 22:49
 
