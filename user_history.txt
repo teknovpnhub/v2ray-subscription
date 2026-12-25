@@ -1,3 +1,7 @@
+testtest | blocked | | blocked 2026-12-26 [Note: | src: aether.txt,masque.txt,wireguard.txt,wireguard1.txt,servers1.txt] | 2026-12-26 00:20
+
+testtest | manual_delete | User manually removed [Note: | src: aether.txt,masque.txt,wireguard.txt,wireguard1.txt,servers1.txt] | 2026-12-26 00:20
+
 testtest | manual_change | Changes:
 - testtest #| src: aether.txt,masque.txt,wireguard.txt
 + testtest #| src: aether.txt,masque.txt,wireguard.txt,wireguard1.txt,servers1.txt
@@ -127,54 +131,6 @@ customer172 | added | [Note: 405.9.26] | 2026-12-17 11:06
 customer89 | unblocked | [Note: 405.9.25] | 2026-12-16 17:13
 
 customer89 | manual_delete | User manually removed [Note: 405.9.25] | 2026-12-16 17:13
-
-customer171 | added | [Note: 405.9.24] | 2026-12-15 17:18
-
-customer170 | added | [Note: 405.9.24] | 2026-12-15 13:23
-
-customer83 | unblocked | [Note: 405.9.24] | 2026-12-15 12:23
-
-customer88 | blocked | | blocked 2026-12-15 | 2026-12-15 12:23
-
-customer83 | manual_delete | User manually removed [Note: 405.9.24] | 2026-12-15 12:23
-
-customer88 | manual_delete | User manually removed | 2026-12-15 12:23
-
-customer88 | unblocked | [Note: 405.9.24] | 2026-12-15 12:17
-
-customer88 | manual_delete | User manually removed [Note: 405.9.24] | 2026-12-15 12:17
-
-customer169 | added | [Note: 405.9.23] | 2026-12-14 17:11
-
-molayi | unblocked | [Note: 405.9.14] | 2026-12-14 13:08
-
-molayi | manual_delete | User manually removed [Note: 405.9.14] | 2026-12-14 13:08
-
-hasan.rasuli | unblocked | [Note: 405.9.23] | 2026-12-14 12:01
-
-hasan.rasuli | manual_delete | User manually removed [Note: 405.9.23] | 2026-12-14 12:01
-
-customer133 | unblocked | [Note: 405.9.22] | 2026-12-13 19:51
-
-customer133 | manual_delete | User manually removed [Note: 405.9.22] | 2026-12-13 19:51
-
-molayi | blocked | | blocked 2026-12-13 [Note: 405.9.14] | 2026-12-13 19:04
-
-molayi | manual_delete | User manually removed [Note: 405.9.14] | 2026-12-13 19:04
-
-customer168 | added | [Note: 405.9.22] | 2026-12-13 18:58
-
-customer128 | manual_delete | User manually removed [Note: 405.9.22 ---src wireguard.txt,servers1.txt] | 2026-12-13 18:23
-
-customer128 | unblocked | [Note: 405.9.22 ---src masque.txt,servers1.txt] | 2026-12-13 18:16
-
-customer128 | manual_delete | User manually removed [Note: 405.9.22 ---src masque.txt,servers1.txt] | 2026-12-13 18:16
-
-customer166 | manual_delete | User manually removed [Note: 405.9.17 ---src servers1.txt] | 2026-12-13 18:04
-
-customer66 | unblocked | [Note: 405.9.22 ---src servers1.txt] | 2026-12-13 17:26
-
-customer66 | manual_delete | User manually removed [Note: 405.9.22 ---src servers1.txt] | 2026-12-13 17:26
 
 customer128 | blocked | | blocked 2026-12-11 [Note: 405.8.5 | src: masque.txt,servers.txt] | 2026-12-11 22:49
 
