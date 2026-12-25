@@ -1,3 +1,79 @@
+vahid | blocked | | blocked 2026-12-26 | 2026-12-26 02:08
+
+customer143 | blocked | | blocked 2026-12-26 [Note: 405.8.25] | 2026-12-26 02:08
+
+customer144 | blocked | | blocked 2026-12-26 [Note: 405.8.25] | 2026-12-26 02:08
+
+farshad.jabbari | blocked | | blocked 2026-12-26 [Note: 405.8.25] | 2026-12-26 02:08
+
+customer145 | blocked | | blocked 2026-12-26 [Note: 405.8.26] | 2026-12-26 02:08
+
+aliakbar.zeynalzade | blocked | | blocked 2026-12-26 [Note: 405.8.26] | 2026-12-26 02:08
+
+customer146 | blocked | | blocked 2026-12-26 [Note: 405.8.26] | 2026-12-26 02:08
+
+customer102 | blocked | | blocked 2026-12-26 [Note: 405.8.26] | 2026-12-26 02:08
+
+fazlalizade | blocked | | blocked 2026-12-26 [Note: 405.8.30] | 2026-12-26 02:08
+
+customer147 | blocked | | blocked 2026-12-26 [Note: 405.8.30] | 2026-12-26 02:08
+
+reza.khani | blocked | | blocked 2026-12-26 [Note: 405.8.30] | 2026-12-26 02:08
+
+customer107 | blocked | | blocked 2026-12-26 [Note: 405.8.30] | 2026-12-26 02:08
+
+customer59 | blocked | | blocked 2026-12-26 [Note: 405.8.30] | 2026-12-26 02:08
+
+milad.zahedi | blocked | | blocked 2026-12-26 [Note: 405.8.27 | src: masque.txt,aether.txt] | 2026-12-26 02:08
+
+javad | blocked | | blocked 2026-12-26 [Note: | src: masque.txt,wireguard.txt] | 2026-12-26 02:08
+
+afshin | blocked | | blocked 2026-12-26 [Note: | src: aether.txt,wireguard.txt] | 2026-12-26 02:08
+
+customer111 | blocked | | blocked 2026-12-26 [Note: 405.8.18] | 2026-12-26 02:08
+
+customer34 | manual_change | Changes:
+- customer34 #405.8.10 | src: servers1.txt
+?                 ^  -
+
++ customer34 #405.9.21 | src: servers1.txt
+?                 ^ +
+ [Note: 405.9.21 | src: servers1.txt] | 2026-12-26 02:08
+
+customer145 | manual_delete | User manually removed [Note: 405.8.26] | 2026-12-26 02:08
+
+milad.zahedi | manual_delete | User manually removed [Note: 405.8.27 | src: masque.txt,aether.txt] | 2026-12-26 02:08
+
+customer143 | manual_delete | User manually removed [Note: 405.8.25] | 2026-12-26 02:08
+
+javad | manual_delete | User manually removed [Note: | src: masque.txt,wireguard.txt] | 2026-12-26 02:08
+
+fazlalizade | manual_delete | User manually removed [Note: 405.8.30] | 2026-12-26 02:08
+
+customer102 | manual_delete | User manually removed [Note: 405.8.26] | 2026-12-26 02:08
+
+aliakbar.zeynalzade | manual_delete | User manually removed [Note: 405.8.26] | 2026-12-26 02:08
+
+farshad.jabbari | manual_delete | User manually removed [Note: 405.8.25] | 2026-12-26 02:08
+
+customer59 | manual_delete | User manually removed [Note: 405.8.30] | 2026-12-26 02:08
+
+vahid | manual_delete | User manually removed | 2026-12-26 02:08
+
+customer146 | manual_delete | User manually removed [Note: 405.8.26] | 2026-12-26 02:08
+
+customer144 | manual_delete | User manually removed [Note: 405.8.25] | 2026-12-26 02:08
+
+customer147 | manual_delete | User manually removed [Note: 405.8.30] | 2026-12-26 02:08
+
+afshin | manual_delete | User manually removed [Note: | src: aether.txt,wireguard.txt] | 2026-12-26 02:08
+
+customer111 | manual_delete | User manually removed [Note: 405.8.18] | 2026-12-26 02:08
+
+customer107 | manual_delete | User manually removed [Note: 405.8.30] | 2026-12-26 02:08
+
+reza.khani | manual_delete | User manually removed [Note: 405.8.30] | 2026-12-26 02:08
+
 testtest | unblocked |  | 2026-12-26 00:40
 
 testtest | manual_delete | User manually removed | 2026-12-26 00:40
