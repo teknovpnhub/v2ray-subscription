@@ -1,3 +1,7 @@
+customer102 | unblocked | [Note: 405.10.5] | 2026-12-26 18:27
+
+customer102 | manual_delete | User manually removed [Note: 405.10.5] | 2026-12-26 18:27
+
 customer132 | unblocked | [Note: 405.10.5] | 2026-12-26 18:01
 
 customer132 | manual_delete | User manually removed [Note: 405.10.5] | 2026-12-26 18:01
