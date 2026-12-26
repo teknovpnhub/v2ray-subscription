@@ -1,3 +1,7 @@
+customer132 | unblocked | [Note: 405.10.5] | 2026-12-26 18:01
+
+customer132 | manual_delete | User manually removed [Note: 405.10.5] | 2026-12-26 18:01
+
 reza.khani | unblocked | [Note: 405.10.5] | 2026-12-26 17:06
 
 reza.khani | manual_delete | User manually removed [Note: 405.10.5] | 2026-12-26 17:06
