@@ -1,3 +1,5 @@
+ehsan | manual_delete | User manually removed [Note: 404.8.3 ---src wireguard.txt,masque.txt,aether.txt,proxychain.txt] | 2026-12-26 13:18
+
 customer147 | unblocked | [Note: 405.10.5] | 2026-12-26 12:56
 
 customer147 | manual_delete | User manually removed [Note: 405.10.5] | 2026-12-26 12:56
