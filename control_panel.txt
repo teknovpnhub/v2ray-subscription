@@ -8,6 +8,7 @@ aether.txt: OFF ---noflags
 tor.txt: OFF
 ✓ masque.txt: ON ---noflags
 ✓ wireguard.txt: ON ---noflags
+proxychain.txt OFF ---noflags
 --------------------------------
 # === SETTINGS ===
 ✓ FLAGS: ON
