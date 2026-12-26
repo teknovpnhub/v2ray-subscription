@@ -1,3 +1,7 @@
+customer147 | unblocked | [Note: 405.10.5] | 2026-12-26 12:56
+
+customer147 | manual_delete | User manually removed [Note: 405.10.5] | 2026-12-26 12:56
+
 customer182 | added | [Note: 405.10.5] | 2026-12-26 12:48
 
 jafar | manual_change | Changes:
