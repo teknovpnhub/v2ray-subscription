@@ -61,7 +61,7 @@ customer66 #405.9.22 | src: servers1.txt
 ehsan1 #405.9.21
 bita #405.9.21
 customer87 #405.9.21
-🚫customer132 #405.8.10 | blocked 2026-12-11
+🚫customer132 ---ub #405.10.5
 🚫customer137 #405.8.14 | blocked 2026-12-11
 🚫fadayi #405.8.9 | blocked 2026-12-11
 🚫customer71 #405.8.14 | blocked 2026-12-11
