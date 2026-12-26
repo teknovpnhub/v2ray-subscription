@@ -1,3 +1,9 @@
+alireza.gareahmadi | manual_change | Changes:
+- alireza.gareahmadi #405.3.23 | src: masque.txt,wireguard.txt
++ alireza.gareahmadi #405.3.23 | src: masque.txt,wireguard.txt,proxychain.txt
+?                                                             +++++++++++++++
+ [Note: 405.3.23 | src: masque.txt,wireguard.txt,proxychain.txt] | 2026-12-26 12:26
+
 customer181 | added | [Note: 405.10.5] | 2026-12-26 11:35
 
 vahid | blocked | | blocked 2026-12-26 | 2026-12-26 02:08
