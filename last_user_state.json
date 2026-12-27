@@ -1,5 +1,6 @@
 {
   "usernames": [
+    "afshin",
     "customer59",
     "customer184",
     "ebrahim.golizade",
@@ -25,7 +26,6 @@
     "vahid",
     "customer144",
     "customer146",
-    "afshin",
     "customer34",
     "testtest",
     "customer92",
@@ -254,6 +254,7 @@
     "mm"
   ],
   "lines": {
+    "afshin": "🚫afshin #| blocked 2026-12-27 | src: proxychain.txt",
     "customer59": "customer59 #405.10.6",
     "customer184": "customer184 #405.10.6",
     "ebrahim.golizade": "🚫ebrahim.golizade #405.9.29 | blocked 2026-12-27",
@@ -279,7 +280,6 @@
     "vahid": "🚫vahid #| blocked 2026-12-26",
     "customer144": "🚫customer144 #405.8.25 | blocked 2026-12-26",
     "customer146": "🚫customer146 #405.8.26 | blocked 2026-12-26",
-    "afshin": "🚫afshin #| blocked 2026-12-26 | src: aether.txt,wireguard.txt",
     "customer34": "customer34 #405.9.21 | src: servers1.txt",
     "testtest": "testtest #| src: aether.txt,masque.txt,wireguard.txt,wireguard1.txt,servers1.txt",
     "customer92": "customer92 #405.10.2",
@@ -507,5 +507,5 @@
     "azmun": "azmun #404.4.29",
     "mm": "🚫mm"
   },
-  "timestamp": "2026-12-27 19:25"
+  "timestamp": "2026-12-27 19:52"
 }
