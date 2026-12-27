@@ -1,4 +1,4 @@
-🚫afshin ---ub ---src proxychain.txt
+afshin #| src: proxychain.txt
 customer59 #405.10.6
 customer184 #405.10.6
 🚫ebrahim.golizade #405.9.29 | blocked 2026-12-27

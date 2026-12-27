@@ -254,7 +254,7 @@
     "mm"
   ],
   "lines": {
-    "afshin": "🚫afshin #| blocked 2026-12-27 | src: proxychain.txt",
+    "afshin": "afshin #| src: proxychain.txt",
     "customer59": "customer59 #405.10.6",
     "customer184": "customer184 #405.10.6",
     "ebrahim.golizade": "🚫ebrahim.golizade #405.9.29 | blocked 2026-12-27",
@@ -507,5 +507,5 @@
     "azmun": "azmun #404.4.29",
     "mm": "🚫mm"
   },
-  "timestamp": "2026-12-27 19:52"
+  "timestamp": "2026-12-27 19:53"
 }
