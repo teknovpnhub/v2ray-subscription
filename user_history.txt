@@ -1,3 +1,5 @@
+customer183 | added | [Note: 405.10.6] | 2026-12-27 12:07
+
 customer102 | unblocked | [Note: 405.10.5] | 2026-12-26 18:27
 
 customer102 | manual_delete | User manually removed [Note: 405.10.5] | 2026-12-26 18:27
@@ -245,10 +247,6 @@ customer174 | added | [Note: 405.9.26] | 2026-12-17 20:09
 customer173 | added | [Note: 405.9.26] | 2026-12-17 18:28
 
 customer172 | added | [Note: 405.9.26] | 2026-12-17 11:06
-
-customer89 | unblocked | [Note: 405.9.25] | 2026-12-16 17:13
-
-customer89 | manual_delete | User manually removed [Note: 405.9.25] | 2026-12-16 17:13
 
 customer128 | blocked | | blocked 2026-12-11 [Note: 405.8.5 | src: masque.txt,servers.txt] | 2026-12-11 22:49
 
