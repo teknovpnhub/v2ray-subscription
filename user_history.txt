@@ -1,3 +1,7 @@
+customer59 | unblocked | [Note: 405.10.6] | 2026-12-27 18:29
+
+customer59 | manual_delete | User manually removed [Note: 405.10.6] | 2026-12-27 18:29
+
 customer184 | added | [Note: 405.10.6] | 2026-12-27 17:08
 
 ebrahim.golizade | blocked | | blocked 2026-12-27 [Note: 405.9.29] | 2026-12-27 13:27
