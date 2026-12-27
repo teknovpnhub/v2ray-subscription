@@ -1,3 +1,7 @@
+ebrahim.golizade | blocked | | blocked 2026-12-27 [Note: 405.9.29] | 2026-12-27 13:27
+
+ebrahim.golizade | manual_delete | User manually removed [Note: 405.9.29] | 2026-12-27 13:27
+
 customer183 | added | [Note: 405.10.6] | 2026-12-27 12:07
 
 customer102 | unblocked | [Note: 405.10.5] | 2026-12-26 18:27

@@ -1,3 +1,4 @@
+🚫ebrahim.golizade #405.9.29 | blocked 2026-12-27
 customer183 #405.10.6
 customer102 #405.10.5
 customer132 #405.10.5
@@ -31,7 +32,6 @@ customer178 #405.10.1
 customer76 #405.9.30
 customer177 #405.9.30
 customer176 #405.9.29
-ebrahim.golizade ---b #405.9.29
 customer2 #405.9.29 | src: servers1.txt
 ansarifard #405.9.29
 habibzade #405.9.29 | src: masque.txt,wireguard.txt,servers1.txt
