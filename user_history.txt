@@ -1,3 +1,7 @@
+testtest | blocked | | blocked 2026-12-28 [Note: | src: aether.txt,masque.txt,wireguard.txt,wireguard1.txt,servers1.txt,proxychain.txt] | 2026-12-28 11:42
+
+testtest | manual_delete | User manually removed [Note: | src: aether.txt,masque.txt,wireguard.txt,wireguard1.txt,servers1.txt,proxychain.txt] | 2026-12-28 11:42
+
 hamed.ayubi | manual_change | Changes:
 - hamed.ayubi #405.5.11 | src: aether.txt,wireguard.txt,servers1.txt
 + hamed.ayubi #405.5.11 | src: proxychain.txt,aether.txt,wireguard.txt,servers1.txt
