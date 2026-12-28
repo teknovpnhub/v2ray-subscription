@@ -1,3 +1,4 @@
+hamed.ayubi #405.5.11 | src: proxychain.txt,aether.txt,wireguard.txt,servers1.txt
 testtest #| src: aether.txt,masque.txt,wireguard.txt,wireguard1.txt,servers1.txt,proxychain.txt
 afshin #| src: proxychain.txt
 customer59 #405.10.6
@@ -96,7 +97,6 @@ customer161 #405.9.12
 nima #| src: servers1.txt,wireguard.txt
 soheyl #405.9.9 | src: masque.txt,wireguard.txt
 customer154 #405.9.7 | src: aether.txt,wireguard.txt
-hamed.ayubi #405.5.11 | src: proxychain.txt,aether.txt,wireguard.txt,servers1.txt
 customer119 #405.9.7 | src: servers1.txt
 customer160 #405.9.11
 customer159 #405.9.11
