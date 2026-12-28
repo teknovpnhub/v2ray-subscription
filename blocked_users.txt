@@ -1,4 +1,3 @@
-jafar #| blocked 2026-12-28 | src: masque.txt,wireguard.txt,aether.txt,servers1.txt,proxychain.txt
 ebrahim.golizade #405.9.29 | blocked 2026-12-27
 customer145 #405.8.26 | blocked 2026-12-26
 milad.zahedi #405.8.27 | blocked 2026-12-26 | src: masque.txt,aether.txt
