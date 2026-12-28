@@ -1,10 +1,10 @@
+ebrahim.golizade #405.9.29
 jafar #| src: masque.txt,wireguard.txt,aether.txt,servers1.txt,proxychain.txt
 testtest #| src: aether.txt,masque.txt,wireguard.txt,wireguard1.txt,servers1.txt,proxychain.txt
 hamed.ayubi #405.5.11 | src: proxychain.txt,aether.txt,wireguard.txt,servers1.txt
 afshin #| src: proxychain.txt
 customer59 #405.10.6
 customer184 #405.10.6
-🚫ebrahim.golizade ---ub #405.9.29
 customer183 #405.10.6
 customer102 #405.10.5
 customer132 #405.10.5
