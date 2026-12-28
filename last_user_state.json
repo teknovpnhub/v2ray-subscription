@@ -1,7 +1,7 @@
 {
   "usernames": [
-    "testtest",
     "jafar",
+    "testtest",
     "hamed.ayubi",
     "afshin",
     "customer59",
@@ -254,8 +254,8 @@
     "mm"
   ],
   "lines": {
+    "jafar": "🚫jafar #| blocked 2026-12-28 | src: masque.txt,wireguard.txt,aether.txt,servers1.txt,proxychain.txt",
     "testtest": "testtest #| src: aether.txt,masque.txt,wireguard.txt,wireguard1.txt,servers1.txt,proxychain.txt",
-    "jafar": "jafar #| src: masque.txt,wireguard.txt,aether.txt,servers1.txt,proxychain.txt",
     "hamed.ayubi": "hamed.ayubi #405.5.11 | src: proxychain.txt,aether.txt,wireguard.txt,servers1.txt",
     "afshin": "afshin #| src: proxychain.txt",
     "customer59": "customer59 #405.10.6",
@@ -507,5 +507,5 @@
     "azmun": "azmun #404.4.29",
     "mm": "🚫mm"
   },
-  "timestamp": "2026-12-28 14:41"
+  "timestamp": "2026-12-28 17:25"
 }
