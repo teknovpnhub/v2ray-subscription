@@ -96,7 +96,7 @@ customer161 #405.9.12
 nima #| src: servers1.txt,wireguard.txt
 soheyl #405.9.9 | src: masque.txt,wireguard.txt
 customer154 #405.9.7 | src: aether.txt,wireguard.txt
-hamed.ayubi #405.5.11 | src: aether.txt,wireguard.txt,servers1.txt
+hamed.ayubi #405.5.11 | src: proxychain.txt,aether.txt,wireguard.txt,servers1.txt
 customer119 #405.9.7 | src: servers1.txt
 customer160 #405.9.11
 customer159 #405.9.11
