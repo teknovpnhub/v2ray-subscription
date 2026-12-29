@@ -1,1 +1,0 @@
-meysam.bampuri #| src: masque.txt,wireguard.txt
