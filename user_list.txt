@@ -112,11 +112,11 @@ customer158 #405.9.9
 customer122 #405.9.8
 customer156 #405.9.8
 customer155 #405.9.8
-customer110 #405.9.7
-bahman.hasanlu #405.9.7
-javadi #405.9.7
-customer121 #405.9.7
-aliasghar.z #405.9.7
+customer110 ---b #405.9.7
+bahman.hasanlu ---b #405.9.7
+javadi ---b #405.9.7
+customer121 ---b #405.9.7
+aliasghar.z ---b #405.9.7
 🚫customer109 #405.7.25 | blocked 2026-11-28
 🚫customer58 #405.7.25 | blocked 2026-11-28
 🚫customer115 #405.7.26 | blocked 2026-11-28
@@ -130,14 +130,14 @@ aliasghar.z #405.9.7
 🚫customer61 #405.7.30 | blocked 2026-11-28
 🚫customer112 #405.7.25 | blocked 2026-11-28
 🚫afshin1 #405.9.4 | blocked 2026-11-26 | src: servers1.txt
-customer153 #405.9.5
-customer152 #405.9.5
-customer125 #405.9.5
-customer151 #405.9.4
-mansur.varmaziyar #405.9.4
-customer150 #405.9.3
-customer149 #405.9.1
-customer148 #405.9.1
+customer153 ---b #405.9.5
+customer152 ---b #405.9.5
+customer125 ---b #405.9.5
+customer151 ---b #405.9.4
+mansur.varmaziyar ---b #405.9.4
+customer150 ---b #405.9.3
+customer149 ---b #405.9.1
+customer148 ---b #405.9.1
 🚫customer108 #405.7.19 | blocked 2026-11-21
 🚫babak.zare #405.7.21 | blocked 2026-11-21
 🚫hadi.mohammadi #405.7.19 | blocked 2026-11-21
